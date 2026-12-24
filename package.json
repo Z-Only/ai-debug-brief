@@ -16,17 +16,17 @@
     "ci-gate": "bash scripts/ci_gate.sh"
   },
   "dependencies": {
-    "vue": "3.5.47"
+    "vue": "3.5.48"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "2.6.0",
     "happy-dom": "20.14.5",
     "typescript": "6.0.3",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.1"
+    "vue-tsc": "3.4.4"
   },
   "description": "A local-first debugging brief builder for build and container logs.",
   "license": "MIT",
